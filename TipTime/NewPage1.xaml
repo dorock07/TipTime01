@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TipTime.NewPage1"
+             Title="NewPage1">
+    <VerticalStackLayout>
+        <Label 
+            Text="Valor: "
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label 
+            Text="Gorjeta: "
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label 
+            Text="0.00"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label 
+            Text="Total: "
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label 
+            Text="0.00"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label 
+            Text="Porcentagem da Gorjeta"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Button 
+            x:Name="QuinzeBtn"
+            Text="15%"
+            SemanticProperties.Hint="Calcular 15%"
+            Clicked="QuinzeBtn_Clicked"
+        />
+        <Button 
+            x:Name="VinteBtn"
+            Text="20%"
+            SemanticProperties.Hint="Calcular 20%"
+            Clicked="VinteBtn_Clicked"
+        />
+        <Button 
+            x:Name="RoundDownBtn"
+            Text="Round Down"
+            Clicked="RoundDownBtn_Clicked"
+        />
+        <Button 
+            x:Name="RoundUpBtn"
+            Text="Round Up"
+            Clicked="RoundUpBtn_Clicked"
+        />
+    </VerticalStackLayout>
+</ContentPage>
